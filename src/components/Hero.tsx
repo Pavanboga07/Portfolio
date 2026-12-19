@@ -73,7 +73,7 @@ const Hero = () => {
 
               <div className="hero-float-card">
                 <span className="float-label">Starting package</span>
-                <strong className="float-value is-gold">₹4,999</strong>
+                <strong className="float-value is-gold">$199</strong>
                 <span className="float-sub">Ready in ~3–5 days</span>
               </div>
             </div>

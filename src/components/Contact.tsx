@@ -309,7 +309,7 @@ const Contact = ({ selectedPackage }: ContactProps) => {
                 {PROFILE.displayName}{" "}
                 <span className="footer-fullname">({PROFILE.fullName})</span>
               </strong>
-              <span>{PROFILE.role} · Solapur &amp; Pune</span>
+              <span>{PROFILE.role} · Working worldwide</span>
             </div>
           </div>
 

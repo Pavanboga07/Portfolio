@@ -21,7 +21,7 @@ const About = () => {
               I&apos;m <strong>{PROFILE.displayName}</strong> ({PROFILE.fullName}), a final-year B.Tech student in Artificial Intelligence &amp; Data Science at {PROFILE.college}, graduating in {PROFILE.graduationYear}.
             </p>
             <p>
-              I build low-cost, high-quality websites and web apps for small businesses in Solapur, Pune, and remotely. My focus is straightforward: mobile-first layouts that load quickly on mobile data, clear service and pricing presentation, Google Maps for local discovery, and WhatsApp-first enquiry and booking flows that make reaching you effortless.
+              I build high-quality, affordable websites and web apps for small businesses worldwide, working remotely from India. My focus is straightforward: mobile-first layouts that load quickly, clear service and pricing presentation, Google Maps for local discovery, and booking/enquiry flows that make reaching you effortless.
             </p>
             <p>
               Alongside freelance web builds, I engineer AI products — including multi-agent LLM systems, RAG pipelines, FastAPI backends, and practical workflow automation. In 2026, I won <strong>1st place at Hack to Future 3.0</strong> with <strong>SentinelX</strong>, a verification-first AI safety and guardrail project.
@@ -60,8 +60,8 @@ const About = () => {
             </span>
             <div>
               <span className="fact-label">Based In</span>
-              <strong className="fact-value">Solapur &amp; Pune</strong>
-              <span className="fact-sub">Maharashtra, India · Remote friendly</span>
+              <strong className="fact-value">India · Worldwide</strong>
+              <span className="fact-sub">Remote friendly · US, UK, AU, EU &amp; UAE clients</span>
             </div>
           </div>
 
@@ -72,7 +72,7 @@ const About = () => {
             <div>
               <span className="fact-label">Focus</span>
               <strong className="fact-value">Local Business Sites &amp; AI</strong>
-              <span className="fact-sub">Mobile-first, WhatsApp booking &amp; RAG</span>
+              <span className="fact-sub">Mobile-first, online booking &amp; RAG</span>
             </div>
           </div>
         </aside>

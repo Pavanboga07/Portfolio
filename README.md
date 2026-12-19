@@ -1,8 +1,8 @@
 # Pavan Boga — Freelance Web Developer & AI Builder Portfolio
 
-A fast, mobile-first freelance portfolio for **Pavan Boga (Parshuram Boga)** — a final-year B.Tech AI & Data Science student at N. K. Orchid College (graduating 2027), based in Solapur & Pune, Maharashtra, India.
+A fast, mobile-first freelance portfolio for **Pavan Boga (Parshuram Boga)** — a final-year B.Tech AI & Data Science student at N. K. Orchid College (graduating 2027), based in India, working with clients worldwide.
 
-Built to showcase real local-business websites, live demo builds, transparent INR packages, AI/software projects, and an email-based project enquiry builder (`pavanboga07@gmail.com`).
+Built to showcase real local-business websites, live demo builds, transparent USD packages for international clients (India pricing on request), AI/software projects, and an email-based project enquiry builder (`pavanboga07@gmail.com`).
 
 ## Live & Featured Projects
 

@@ -6,8 +6,8 @@ export const PROFILE = {
   education: "Final-year B.Tech, Artificial Intelligence & Data Science",
   college: "N. K. Orchid College",
   graduationYear: "2027",
-  location: "Solapur & Pune, Maharashtra, India",
-  availability: "Available for remote work",
+  location: "India · Working with clients worldwide",
+  availability: "Available for remote work worldwide",
   email: "pavanboga07@gmail.com",
   github: "https://github.com/Pavanboga07",
   linkedin: "https://www.linkedin.com/in/parshuramboga07",
@@ -19,14 +19,14 @@ export const HERO = {
   headlineLead: "I build websites that bring local businesses",
   headlineEmphasis: "more enquiries.",
   subheadline:
-    "I'm Pavan Boga, a web developer and AI builder from Maharashtra. I create fast, mobile-first websites for salons, clinics, shops and startups — with clear pricing, WhatsApp booking/enquiry flows and clean design that builds trust.",
+    "I'm Pavan Boga, a web developer and AI builder from India working with clients worldwide. I create fast, mobile-first websites for salons, clinics, shops and startups — with clear pricing, online booking/enquiry flows and clean design that builds trust.",
   primaryCta: "See my work",
   secondaryCta: "Start a project",
   proofStrip: [
     "Live client website",
     "3 live demo builds",
     "Hack to Future 3.0 winner",
-    "Websites from ₹4,999",
+    "Websites from $199",
   ],
 } as const;
 
@@ -72,13 +72,13 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     labelTone: "demo",
     category: "Clinic Website Demo",
     description:
-      "A calm, trustworthy dental clinic website demo presenting treatments with upfront INR pricing, specialist profiles, clinic hours, location details, and a clear appointment-booking flow.",
+      "A calm, trustworthy dental clinic website demo presenting treatments with upfront pricing, specialist profiles, clinic hours, location details, and a clear appointment-booking flow.",
     features: [
-      "Transparent INR treatment menu with clear descriptions",
+      "Transparent treatment menu with clear descriptions",
       "Specialist profiles, clinic hours & location/map section",
       "Structured appointment-booking flow built for mobile",
     ],
-    tags: ["Healthcare Demo", "INR Pricing", "Booking Flow", "Responsive UI"],
+    tags: ["Healthcare Demo", "Clear Pricing", "Booking Flow", "Responsive UI"],
     liveUrl: "https://clinic-site-one.vercel.app",
     githubUrl: "https://github.com/Pavanboga07/clinic-site",
     disclaimer:
@@ -91,13 +91,13 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     labelTone: "demo",
     category: "E-Commerce Website Demo",
     description:
-      "A minimalist e-commerce storefront demo for everyday-carry and desk essentials. Built to showcase products cleanly with INR pricing, material breakdowns, shipping/warranty sections, and a focused shopping experience.",
+      "A minimalist e-commerce storefront demo for everyday-carry and desk essentials. Built to showcase products cleanly with clear pricing, material breakdowns, shipping/warranty sections, and a focused shopping experience.",
     features: [
-      "Clean product collection layout with INR pricing",
+      "Clean product collection layout with clear pricing",
       "Dedicated materials, shipping & warranty information sections",
       "Minimalist, mobile-first browsing and product detail flow",
     ],
-    tags: ["E-Commerce Demo", "Product Catalogue", "INR Pricing", "Minimalist UI"],
+    tags: ["E-Commerce Demo", "Product Catalogue", "Clear Pricing", "Minimalist UI"],
     liveUrl: "https://e-commerce-site-pavanboga07s-projects.vercel.app",
     githubUrl: "https://github.com/Pavanboga07/e-commerce-site",
     disclaimer:
@@ -223,30 +223,30 @@ export interface PricingPackage {
 
 export const PRICING_PACKAGES: PricingPackage[] = [
   {
-    id: "Landing Page — ₹4,999",
+    id: "Landing Page — $199",
     name: "Landing Page",
-    price: "₹4,999",
-    tag: "First-client pricing",
+    price: "$199",
+    tag: "Starter package",
     summary: "A focused single-page website ready in about 3–5 days.",
     features: [
       "One mobile-first page",
       "Services, prices & photo gallery",
       "Google Maps location & directions",
-      "WhatsApp enquiry button",
+      "Booking / enquiry button (WhatsApp, email or your booking tool)",
       "Two revision rounds included",
     ],
     ctaLabel: "Choose Landing Page",
   },
   {
-    id: "Business Website — ₹9,999",
+    id: "Business Website — $399",
     name: "Business Website",
-    price: "₹9,999",
+    price: "$399",
     tag: "Most popular",
     highlight: true,
     summary: "A full multi-page presence built to present everything clearly.",
     features: [
       "Around 5 custom pages",
-      "Service catalogue with clear INR pricing",
+      "Service catalogue with clear pricing",
       "Photo gallery & business story",
       "Enquiry / booking form flow",
       "Basic Google / local SEO setup",
@@ -254,9 +254,9 @@ export const PRICING_PACKAGES: PricingPackage[] = [
     ctaLabel: "Choose Business Website",
   },
   {
-    id: "Web App / MVP — from ₹19,999",
+    id: "Web App / MVP — from $799",
     name: "Web App / MVP",
-    price: "₹19,999",
+    price: "$799",
     period: "starting from",
     summary: "Custom interactive products, portals, and startup MVPs.",
     features: [
@@ -269,9 +269,9 @@ export const PRICING_PACKAGES: PricingPackage[] = [
     ctaLabel: "Discuss Web App / MVP",
   },
   {
-    id: "Maintenance — ₹999/month",
+    id: "Maintenance — $49/month",
     name: "Maintenance",
-    price: "₹999",
+    price: "$49",
     period: "/month",
     summary: "Simple post-launch care so your site stays accurate and healthy.",
     features: [
@@ -286,7 +286,7 @@ export const PRICING_PACKAGES: PricingPackage[] = [
 ];
 
 export const PRICING_TERMS =
-  "50% advance to start, balance on delivery. Two revision rounds included. Domain is registered in the client's name — you own it.";
+  "50% advance to start, balance on delivery. Two revision rounds included. Domain is registered in the client's name — you own it. Prices in USD for international clients; India pricing available on request.";
 
 export interface ProcessStep {
   number: string;
@@ -317,7 +317,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
     number: "04",
     title: "Launch & support",
     description:
-      "Your site goes live on your own domain; optional ₹999/month maintenance after that.",
+      "Your site goes live on your own domain; optional $49/month maintenance after that.",
   },
 ];
 
@@ -381,7 +381,7 @@ export const FAQS: FAQItem[] = [
   {
     question: "How much does a website cost?",
     answer:
-      "Packages start at ₹4,999 for a focused Landing Page (first-client pricing), ₹9,999 for a Business Website (~5 pages), and from ₹19,999 for a Web App or MVP. Ongoing maintenance is optional at ₹999/month. All terms are clear upfront: 50% advance to start, balance on delivery.",
+      "Packages start at $199 for a focused Landing Page, $399 for a Business Website (~5 pages), and from $799 for a Web App or MVP. Ongoing maintenance is optional at $49/month. Prices are in USD for international clients, with India pricing available on request. All terms are clear upfront: 50% advance to start, balance on delivery.",
   },
   {
     question: "How long does it take?",
@@ -394,9 +394,9 @@ export const FAQS: FAQItem[] = [
       "Yes. Your domain is always registered in your own name — you own it completely. There is no lock-in.",
   },
   {
-    question: "Can customers book or order on WhatsApp?",
+    question: "Can customers book or order online?",
     answer:
-      "Yes. I design WhatsApp-first enquiry, booking, and ordering flows so customers can pick services or items and send a neat, prefilled message straight to your business WhatsApp.",
+      "Yes. I design booking, enquiry and ordering flows around how your customers already reach you — WhatsApp, email, or your existing booking tool (Fresha, Square, Calendly and similar).",
   },
   {
     question: "What do you need from me to start?",
@@ -406,7 +406,7 @@ export const FAQS: FAQItem[] = [
   {
     question: "Do you maintain the site after launch?",
     answer:
-      "Yes. I offer an optional ₹999/month maintenance plan covering updates, small changes, fixes, and ongoing support whenever you need tweaks.",
+      "Yes. I offer an optional $49/month maintenance plan covering updates, small changes, fixes, and ongoing support whenever you need tweaks.",
   },
 ];
 
@@ -422,10 +422,10 @@ export const BUSINESS_TYPES = [
 ] as const;
 
 export const PACKAGE_OPTIONS = [
-  "Landing Page — ₹4,999",
-  "Business Website — ₹9,999",
-  "Web App / MVP — from ₹19,999",
-  "Maintenance — ₹999/month",
+  "Landing Page — $199",
+  "Business Website — $399",
+  "Web App / MVP — from $799",
+  "Maintenance — $49/month",
   "AI Add-on / Custom Quote",
   "Not sure yet — help me choose",
 ] as const;

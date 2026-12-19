@@ -28,7 +28,7 @@ const Pricing = ({ onSelectPackage }: PricingProps) => {
             Clear packages, <em>honest upfront pricing</em>
           </h2>
           <p className="section-subtitle">
-            Fixed starting prices in INR with no surprise retainers or hidden lock-ins. Pick a starting point and I&apos;ll confirm exact scope before we begin.
+            Fixed starting prices in USD for international clients, with no surprise retainers or hidden lock-ins. India pricing available on request. Pick a starting point and I&apos;ll confirm exact scope before we begin.
           </p>
         </div>
 
