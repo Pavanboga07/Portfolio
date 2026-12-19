@@ -1,0 +1,38 @@
+.avatar-stage {
+  position: relative;
+  width: 100%;
+  height: clamp(360px, 46vw, 520px);
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.avatar-stage.is-dragging {
+  cursor: grabbing;
+}
+
+.avatar-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.avatar-fallback {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 360px;
+  border-radius: var(--radius-xl);
+  background: radial-gradient(ellipse 70% 70% at 50% 40%, rgba(16, 185, 129, 0.16), rgba(10, 16, 13, 0.9));
+  border: 1px solid var(--border);
+}
+
+.avatar-fallback-badge {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+}

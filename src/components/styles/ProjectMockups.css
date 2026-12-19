@@ -1,0 +1,531 @@
+.mockup-frame {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #0a0f0d;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.42);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover .mockup-frame {
+  border-color: var(--border-strong);
+}
+
+.mockup-chrome {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: rgba(6, 9, 8, 0.92);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mockup-dots {
+  display: flex;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.mockup-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.mockup-dots span:first-child {
+  background: rgba(212, 175, 95, 0.65);
+}
+
+.mockup-dots span:nth-child(2) {
+  background: rgba(16, 185, 129, 0.55);
+}
+
+.mockup-address {
+  flex: 1;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.mockup-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 1. Vasundhara Makeover — editorial plum & gold */
+.vm-screen {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  background:
+    radial-gradient(ellipse 80% 70% at 95% 5%, rgba(212, 175, 95, 0.2), transparent 60%),
+    linear-gradient(160deg, #27131e 0%, #170d14 55%, #0f1411 100%);
+  color: #f9f3eb;
+}
+
+.vm-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(212, 175, 95, 0.2);
+}
+
+.vm-logo {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: #ebd08c;
+}
+
+.vm-links {
+  display: flex;
+  gap: 10px;
+  font-size: 0.66rem;
+  color: rgba(249, 243, 235, 0.72);
+}
+
+.vm-hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 14px;
+}
+
+.vm-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #dfbe72;
+  margin-bottom: 6px;
+}
+
+.vm-title {
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  margin-bottom: 10px;
+}
+
+.vm-title em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: #ebd08c;
+}
+
+.vm-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.vm-chips span {
+  font-size: 0.62rem;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(249, 243, 235, 0.78);
+}
+
+.vm-chips span.is-active {
+  background: rgba(212, 175, 95, 0.22);
+  border-color: rgba(212, 175, 95, 0.52);
+  color: #f4df9e;
+}
+
+.vm-cta-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+}
+
+.vm-cta-box > span {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(249, 243, 235, 0.6);
+}
+
+.vm-wa-btn {
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: #10b981;
+  color: #052218;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.vm-packages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.vm-pkg {
+  padding: 11px 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.vm-pkg.is-featured {
+  background: rgba(212, 175, 95, 0.12);
+  border-color: rgba(212, 175, 95, 0.45);
+}
+
+.vm-pkg-name {
+  font-size: 0.62rem;
+  color: rgba(249, 243, 235, 0.75);
+}
+
+.vm-pkg-price {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #ebd08c;
+}
+
+.vm-pkg-sub {
+  font-size: 0.58rem;
+  color: rgba(249, 243, 235, 0.56);
+}
+
+.vm-footer-bar {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: rgba(249, 243, 235, 0.62);
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* 2. Solis Dental Studio — calm ivory & slate teal */
+.sl-screen {
+  flex: 1;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  background: linear-gradient(160deg, #f3f7f5 0%, #e4eeea 100%);
+  color: #102a25;
+}
+
+.sl-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.sl-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.sl-mark {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #0f766e;
+}
+
+.sl-btn-sm {
+  font-size: 0.62rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #0f766e;
+  color: #fff;
+}
+
+.sl-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #0f766e;
+  margin-bottom: 4px;
+}
+
+.sl-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+}
+
+.sl-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sl-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 118, 110, 0.14);
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+.sl-tag {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  font-weight: 500;
+  color: #0f766e;
+}
+
+.sl-meta {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: #3f605a;
+}
+
+/* 3. Noma Carry Co. — warm minimalist stone */
+.nm-screen {
+  flex: 1;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  background: linear-gradient(160deg, #f4f1ea 0%, #e7e1d5 100%);
+  color: #211f1b;
+}
+
+.nm-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(33, 31, 27, 0.12);
+}
+
+.nm-logo {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+}
+
+.nm-links {
+  display: flex;
+  gap: 10px;
+  font-size: 0.62rem;
+  color: #625b4f;
+}
+
+.nm-products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.nm-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nm-art {
+  aspect-ratio: 4 / 3;
+  border-radius: 8px;
+  background: #ede9e0;
+  border: 1px solid rgba(33, 31, 27, 0.08);
+  display: grid;
+  place-items: center;
+  padding: 6px;
+}
+
+.nm-art svg {
+  width: 100%;
+  height: 100%;
+}
+
+.nm-name {
+  font-size: 0.66rem;
+  font-weight: 700;
+}
+
+.nm-meta {
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  color: #6f6658;
+}
+
+.nm-footer {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: #625b4f;
+  padding-top: 8px;
+  border-top: 1px solid rgba(33, 31, 27, 0.1);
+}
+
+/* 4. RelayOps AI — deep carbon + amber/emerald nodes */
+.ro-screen {
+  flex: 1;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  background:
+    radial-gradient(ellipse 80% 60% at 80% 0%, rgba(16, 185, 129, 0.18), transparent 65%),
+    linear-gradient(160deg, #0b1110 0%, #070a09 100%);
+  color: #edf4f0;
+}
+
+.ro-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ro-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.ro-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.ro-pill {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 95, 0.45);
+  color: var(--gold-bright);
+}
+
+.ro-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #6ee7b7;
+  margin-bottom: 4px;
+}
+
+.ro-title {
+  font-size: 1.04rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.ro-pipeline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.ro-node {
+  flex: 1;
+  padding: 9px 8px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.ro-node.is-active {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: rgba(16, 185, 129, 0.42);
+}
+
+.ro-node span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  color: var(--text-muted);
+}
+
+.ro-node strong {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+.ro-line {
+  width: 14px;
+  height: 1px;
+  background: rgba(212, 175, 95, 0.45);
+  flex-shrink: 0;
+}
+
+.ro-tiers {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: var(--text-secondary);
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 480px) {
+  .vm-links {
+    display: none;
+  }
+
+  .vm-packages {
+    grid-template-columns: 1fr;
+  }
+
+  .vm-footer-bar {
+    flex-direction: column;
+    gap: 2px;
+  }
+}
